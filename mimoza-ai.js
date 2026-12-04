@@ -97,6 +97,7 @@
     who: "Jam Mimoza AI, asistentja virtuale e IAM Power Academy. Nuk jam Mimoza personalisht, por të ndihmoj të gjesh paketën e duhur dhe të lidh me skuadrën për çdo gjë tjetër.",
     hi: "Përshëndetje! Çfarë po kërkon ose çfarë dëshiron të ndryshosh tani?",
     parent: "Po, kursi i prindërimit është Programi \"Dashuri pa Frikë\" (10 module me Mimozën dhe Avni Thaqin): dashuria pa kushte, komunikimi prind-fëmijë, plagët emocionale, kufijtë e shëndetshëm, respekti dhe ndryshimi i modeleve familjare. Gjendet brenda \"Paketa 1: Menaxhimi i emocioneve dhe mendimeve\", që përfshihet te Masterclass IAM Power (99 €, qasje 1 vit, Zoom live 2 herë në muaj me Mimozën):\nhttps://iampower.al/product/masterclass-iam-power/\n\nPo ashtu edhe te 40 Ditë Çlirim Shpirtëror (150 €):\nhttps://iampower.al/product/40-dite-clirim-shpirteror/\n\nFlet edhe për adoleshentët. Çfarë të shqetëson më shumë në marrëdhënien me fëmijët ose adoleshentët?",
+    book: "Oferta e librit: \"Magjia e të Folurit Pozitiv\" (PDF + audio e lexuar nga Mimoza) për vetëm 4,99 € (nga 9,99 €). Përfshin qasje në llogarinë tënde menjëherë pas pagesës, garanci kthimi 14 ditë dhe, nëse e blen deri më 31 dhjetor, bonus grupin në WhatsApp.\n\nBleje këtu: https://iampower.al/checkout/?add-to-cart=63662\nMë shumë: https://iampower.al/magjia-libri/",
     thx: "Me kënaqësi! Nëse ke ndonjë pyetje tjetër, jam këtu.",
     info: "Me kënaqësi! Tregomë me fjalët e tua çfarë po të bllokon ose çfarë dëshiron të ndryshosh tani (para, emocione, vetëbesim, qetësi, biznes, certifikim), dhe të propozoj një kurs që të përshtatet."
   };
@@ -105,6 +106,7 @@
     [/cmim|sa kushton|kushtoj|ofert|zbritj|black friday|paket|kurset|aktual/, "OFFERS"],
     [/regjistr|si blej|si e blej|si paguaj|blej|bli /, "REGISTER"],
     [/falas|pa pages|provoj|prove/, "FREE"],
+    [/\blibr|magji|ebook|pdf|audio/, P.book],
     [/prinder|femij|adoleshent|prindi/, P.parent],
     [/\bpara\b|parat|borxh|financ|pasur|te ardhura|rrjedh/, P.money],
     [/vetebesim|besim|vler[eë] per veten|kufizu/, P.self],
@@ -180,7 +182,7 @@
     if (CRISIS_RE.test(text)) { bot(CRISIS); return; }
     if (SENSITIVE_RE.test(text)) { botT(NOTICE); return; }
     var exact = smart(text);
-    if (CONFIG.endpoint && (exact !== OFFERS || text.length < 40) && (exact === OFFERS || exact === REGISTER || exact === FREE || exact === TEAM || exact === P.info)) {
+    if (CONFIG.endpoint && (exact !== OFFERS || text.length < 40) && (exact === OFFERS || exact === REGISTER || exact === FREE || exact === TEAM || exact === P.info || exact === P.book)) {
       if (exact === TEAM) bot(TEAM); else botT(exact);
       return;
     }
