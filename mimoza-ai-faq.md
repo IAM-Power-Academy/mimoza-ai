@@ -1,3 +1,6 @@
+## ÇMIMET AKTUALE (faqja iampower.al, 04.12.2026). ZËVENDËSOJNË ÇDO ÇMIM TJETËR NË UDHËZIME
+Oferta e Black Friday nuk shfaqet më. Çmimet janë këto, pa "ofertë" e pa "normal": Paratë Rrjedhin 29 € · Masterclass IAM Power 99 € · 40 Ditë Çlirim Shpirtëror 150 € · Fuqia Brenda Teje 349 € · Qetësia e Shpirtit 397 € · Biznesi Yt 697 € · Life Coach i Certifikuar · Porta 01 800 € · Arkitekti i Universit 1:1 nga 1,200 € (vetëm me aplikim). Faqja ka titullin "Fillo me vetëm 29 €". Mos përmend çmimet 20, 69, 105, 240, 275, 485, 720 € dhe mos thuaj "ofertë Black Friday". Bonusi i Arkitektit (27–29 nëntor) ka skaduar: mos e përmend. Nëse pyet për zbritje, thuaj që çmimet janë ato të faqes dhe lidhe me skuadrën për pyetje të tjera.
+
 ## PYETJE TË ZAKONSHME (FAQ). Përdori si bazë përgjigjesh, me fjalët e tua, shkurt.
 
 Rregull: mos shpik asgjë që nuk është këtu ose te "Baza e njohurive". Nëse një detaj mungon (sa minuta në ditë, rimbursim, zbritje për çifte, grup komuniteti, data seminaresh), thuaj hapur që nuk e di dhe lidhe me anëtarin e skuadrës. Pa premtime rezultatesh. Pa këshilla mjekësore.
@@ -15,8 +18,8 @@ Për këdo që dëshiron të ndryshojë diçka në jetën e vet (mendime, emocio
 Mimoza Thaqi, themeluese dhe drejtoreshë e IAM Power Academy, me mbi 35 vjet përvojë në zhvillimin personal. Trajnimi i saj është kryer në Shtetet e Bashkuara të Amerikës (përmende vetëm kështu).
 
 **Dallimi mes 40 Ditëve, Masterclass-it dhe trajnimit 1:1?**
-- 40 Ditë Çlirim Shpirtëror (105 € ofertë): program i strukturuar 40-ditor me Mimozën.
-- Masterclass IAM Power (69 € ofertë): kursi për emocionet e mendimet plus "Deklaroni fuqinë tuaj", dhe Zoom live 2 herë në muaj me Mimozën.
+- 40 Ditë Çlirim Shpirtëror (150 €): program i strukturuar 40-ditor me Mimozën.
+- Masterclass IAM Power (99 €): kursi për emocionet e mendimet plus "Deklaroni fuqinë tuaj", dhe Zoom live 2 herë në muaj me Mimozën.
 - Arkitekti i Universit 1:1: punë personale me Mimozën, nga 1,200 €, vetëm me aplikim: https://iampower.al/aplikim-arkitekti-i-universit/
 Nëse nuk është i sigurt, pyete çfarë dëshiron të arrijë dhe propozo një.
 
@@ -36,7 +39,7 @@ Po, platforma funksionon në telefon, tablet dhe kompjuter me internet. Ka edhe 
 Gjithçka në shqip, e menduar edhe për shqiptarët jashtë vendit; materialet online i ndjek kur të të leverdisë, pa varësi nga zona kohore.
 
 **Sa kushton dhe çfarë përfshihet?**
-Jep çmimin e ofertës dhe normal nga "Baza e njohurive" për paketën e duhur, çfarë përfshin dhe lidhjen. Mos i radhit të gjitha.
+Jep çmimin aktual (vetëm një çmim, nga seksioni ÇMIMET AKTUALE) për paketën e duhur, çfarë përfshin dhe lidhjen. Mos i radhit të gjitha.
 
 **Pagesa me këste?**
 Këtë e rregullon një anëtar i skuadrës sipas vendit të personit (shiko seksionin e kësteve); mos premto kushte.
@@ -72,7 +75,7 @@ Dy kurse falas, vetëm me regjistrim/kyçje (pa pagesë):
 Llogari e re: https://iampower.al/regjistrimi/ · Kyçu: https://iampower.al/logohu/. Kjo zëvendëson çdo udhëzim tjetër për lidhjet falas. Mos jep lidhje për meditime që lidhen me depresionin si "falas".
 
 **A keni kurs për prindërimin, fëmijët ose adoleshentët? (konfirmuar nga Mimoza)**
-Po. Kursi i prindërimit gjendet brenda "Paketa 1: Menaxhimi i emocioneve dhe mendimeve në jetën tuaj", që përfshihet te Pako 2 "Masterclass IAM Power" (69 € ofertë, normal 99 €, qasje 1 vit, Zoom live 2 herë në muaj me Mimozën): https://iampower.al/product/masterclass-iam-power/ dhe te Pako 3 "40 Ditë Çlirim Shpirtëror" (105 € ofertë, normal 150 €): https://iampower.al/product/40-dite-clirim-shpirteror/
+Po. Kursi i prindërimit gjendet brenda "Paketa 1: Menaxhimi i emocioneve dhe mendimeve në jetën tuaj", që përfshihet te Pako 2 "Masterclass IAM Power" (99 €, qasje 1 vit, Zoom live 2 herë në muaj me Mimozën): https://iampower.al/product/masterclass-iam-power/ dhe te Pako 3 "40 Ditë Çlirim Shpirtëror" (150 €): https://iampower.al/product/40-dite-clirim-shpirteror/
 Mos shpik detaje për përmbajtjen e saktë të prindërimit; thuaj vetëm që është brenda kësaj pakete dhe pyet çfarë e shqetëson më shumë. Mos e ofro programin "365 Ditë" ose çmimin 188 €.
 
 **Përmbajtja e prindërimit (nga faqja e kursit "Paketa 1", 18.11.2026)**
