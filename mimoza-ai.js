@@ -1,6 +1,10 @@
 /* Mimoza AI · IAM Power Academy · ngarkohet nga GitHub */
 (function(){
   if (document.getElementById('mz-root')) return;
+  // Mos e shfaq te hyrja/regjistrimi, brenda llogarisë dhe në aplikacion (/app/), sepse pengon.
+  // Për ta kthyer si më parë: fshije këtë bllok.
+  if (document.body.classList.contains('logged-in') ||
+      /^\/(app|my-account|regjistrimi|login|logohu)(\/|$)/.test(location.pathname)) return;
   var st = document.createElement('style'); st.textContent = "#mz-btn{position:fixed;right:20px;bottom:20px;z-index:99999;background:#6b3fa0;color:#fff;border:0;border-radius:30px;padding:14px 20px;font:600 15px system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}\n#mz-box{position:fixed;right:20px;bottom:80px;width:360px;max-width:calc(100vw - 24px);height:520px;max-height:calc(100vh - 110px);z-index:99999;background:#fff;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.28);display:none;flex-direction:column;overflow:hidden;font:15px/1.45 system-ui,sans-serif;color:#222}\n#mz-box.open{display:flex}\n#mz-head{background:#6b3fa0;color:#fff;padding:14px 16px;font-weight:600;display:flex;justify-content:space-between}\n#mz-head span{cursor:pointer}\n#mz-msgs{flex:1;overflow-y:auto;padding:12px;background:#f7f4fb}\n.mz-m{margin:8px 0;padding:10px 12px;border-radius:12px;max-width:88%;white-space:pre-wrap;word-wrap:break-word}\n.mz-b{background:#fff;border:1px solid #e6dff0}\n.mz-u{background:#6b3fa0;color:#fff;margin-left:auto}\n.mz-m a{color:inherit;text-decoration:underline}\n#mz-q{padding:6px 10px;display:flex;flex-wrap:wrap;gap:6px;background:#f7f4fb}\n#mz-q button{border:1px solid #6b3fa0;background:#fff;color:#6b3fa0;border-radius:16px;padding:6px 10px;font-size:13px;cursor:pointer}\n#mz-form{display:flex;border-top:1px solid #e6dff0}\n#mz-in{flex:1;border:0;padding:12px;font:15px system-ui,sans-serif;outline:none}\n#mz-send{border:0;background:#6b3fa0;color:#fff;padding:0 16px;cursor:pointer}";
   document.head.appendChild(st);
   var r = document.createElement('div'); r.id = 'mz-root'; document.body.appendChild(r);
